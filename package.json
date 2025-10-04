@@ -1,0 +1,52 @@
+{
+  "name": "yaris-ledger-frontend-rewrite",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/auto-semantic-version.js && vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext ts,tsx",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit",
+    "shadcn": "shadcn-ui"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "^1.1.1",
+    "axios": "^1.7.9",
+    "class-variance-authority": "^0.7.0",
+    "lucide-react": "^0.447.0",
+    "node-fetch": "^3.3.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.0.2",
+    "tailwind-merge": "^2.5.3",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.9.0",
+    "@types/node": "^24.6.2",
+    "@types/react": "^19.0.3",
+    "@types/react-dom": "^19.0.2",
+    "@vitejs/plugin-react-swc": "^3.7.0",
+    "autoprefixer": "^10.4.20",
+    "esbuild": "^0.25.10",
+    "eslint": "^9.9.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.11",
+    "eslint-plugin-tailwindcss": "^3.17.5",
+    "globals": "^15.8.0",
+    "postcss": "^8.4.49",
+    "prettier": "^3.3.3",
+    "shadcn-ui": "^0.9.5",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.10.0",
+    "vite": "^5.4.8"
+  },
+  "overrides": {
+    "esbuild": "^0.25.10"
+  }
+}
